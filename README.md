@@ -23,7 +23,7 @@ Works with official QIDI firmware, and with WarRig firmware once it is released.
 
 ## Contents
 
-- [What's new in 1.3.2](#whats-new-in-132)
+- [What's new in 1.3.3](#whats-new-in-133)
 - [Supported printers](#supported-printers)
 - [Features](#features)
 - [Download and install](#download-and-install)
@@ -37,15 +37,12 @@ Works with official QIDI firmware, and with WarRig firmware once it is released.
 
 ---
 
-## What's new in 1.3.2
+## What's new in 1.3.3
 
-Version **1.3.2** (Android version code **84**) adds the **Community** tab. Find published APKs on the [Releases page](https://github.com/RuntimeRangerVS/WarRigCompanionApp/releases).
-
-- **Showcase** your prints with up to three photos and details such as printer and material. Like a print, reply to a comment, save a thread or share its link.
-- **Help** lets you ask a printing question and mark it solved. Search by keyword, printer or material, or filter for solved threads.
-- **Ideas** lets members suggest improvements and vote. Administrators can update an idea’s status. The **Updates** tab carries WarRig announcements. Everyone can read them, and only administrators can post or reply there.
-- **Account** brings together your profile, saved threads and alerts. To get replies and @mentions on your phone, open **Community → Account → Profile**, enable **Phone notifications**, allow notifications if Android asks, and tap **Save profile**. WarRig checks about every 15 minutes. Android may delay delivery to save battery.
-- **Moderation** lets moderators and administrators review reports and remove posts or replies. Administrators can also appoint or remove moderators and suspend or restore accounts.
+- Community fixes. Fixed a crash when switching between Profile, Saved and Notifications. Forum tabs stay in place while posts refresh and Showcase photos load.
+- Printer compatibility. WarRig checks the printer’s software before connecting and blocks connections to printers running certain unsupported firmware. If verification can’t finish, tap Retry.
+- Camera startup. The “New camera options” popup no longer appears at startup. Camera settings are available on the Camera page.
+- In-app release notes. Open Settings → Updates to see what’s new. When WarRig finds a newer release, its notes replace the current ones. Older notes aren’t saved.
 
 ---
 
