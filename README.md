@@ -47,15 +47,6 @@ Version **1.3.2** (Android version code **84**) adds the **Community** tab. Find
 - **Account** brings together your profile, saved threads and alerts. To get replies and @mentions on your phone, open **Community → Account → Profile**, enable **Phone notifications**, allow notifications if Android asks, and tap **Save profile**. WarRig checks about every 15 minutes. Android may delay delivery to save battery.
 - **Moderation** lets moderators and administrators review reports and remove posts or replies. Administrators can also appoint or remove moderators and suspend or restore accounts.
 
-## What's new in 1.3.0
-
-- **Print watch:** a live camera view that also checks the print every 10 seconds: filament sensor, nozzle and bed temperatures, and whether the print is still moving. If something looks wrong twice in a row, you get a warning with **Pause** and **Stop**, or you can ignore it for that print. Open it from the camera page
-- **Tablet dashboard:** on a tablet held sideways, Home becomes one screen with the camera, print progress, temperatures, fans, the BOX and the main buttons
-- **Back up and restore the app:** save all of WarRig Companion's settings (printers, alerts, presets, camera and more) to a file, restore them on a new phone, and turn on a weekly backup to a folder you choose. Your control PIN and API keys are never put in the backup
-- **Printer screen lock:** see whether a WarRig printer's touchscreen lock is on, and clear a forgotten screen PIN from the app
-- **WarRig printer codes:** a code from the WarRig printer screen now also sets up the printer's alerts on your phone. Codes from older WarRig screens still work
-- **Night mode:** if the printer's WarRig night mode has turned its light off, the app turns it on while you watch the camera, then off again
-
 ---
 
 ## Supported printers
