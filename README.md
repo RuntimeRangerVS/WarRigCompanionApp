@@ -16,14 +16,14 @@
 Works with official QIDI firmware, and with WarRig firmware once it is released.
 
 ![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)
-![Version](https://img.shields.io/badge/version-1.3.0-FF8709)
+![Version](https://img.shields.io/badge/upcoming-1.3.2-FF8709)
 ![License](https://img.shields.io/badge/license-All%20rights%20reserved-lightgrey)
 
 ---
 
 ## Contents
 
-- [What's new in 1.3.0](#whats-new-in-130)
+- [What's new in 1.3.2](#whats-new-in-132)
 - [Supported printers](#supported-printers)
 - [Features](#features)
 - [Download and install](#download-and-install)
@@ -36,6 +36,16 @@ Works with official QIDI firmware, and with WarRig firmware once it is released.
 - [License](#license)
 
 ---
+
+## What's new in 1.3.2
+
+Version **1.3.2** (Android version code **84**) adds the **Community** tab. Find published APKs on the [Releases page](https://github.com/RuntimeRangerVS/WarRigCompanionApp/releases).
+
+- **Showcase** your prints with up to three photos and details such as printer and material. Like a print, reply to a comment, save a thread or share its link.
+- **Help** lets you ask a printing question and mark it solved. Search by keyword, printer or material, or filter for solved threads.
+- **Ideas** lets members suggest improvements and vote. Administrators can update an idea’s status. The **Updates** tab carries WarRig announcements. Everyone can read them, and only administrators can post or reply there.
+- **Account** brings together your profile, saved threads and alerts. To get replies and @mentions on your phone, open **Community → Account → Profile**, enable **Phone notifications**, allow notifications if Android asks, and tap **Save profile**. WarRig checks about every 15 minutes. Android may delay delivery to save battery.
+- **Moderation** lets moderators and administrators review reports and remove posts or replies. Administrators can also appoint or remove moderators and suspend or restore accounts.
 
 ## What's new in 1.3.0
 
@@ -235,12 +245,14 @@ Settings is a short menu. Tap a row to open its page.
 
 ## Privacy and permissions
 
-WarRig Companion talks **only to your printer** (and smart plug, if you set one up), plus GitHub for the update check. Away from home it uses the Tailscale or https address you gave it. If you turn on printer-sent alerts, the printer sends short alert messages through ntfy to a random topic only you know. The app has no accounts, no cloud and no tracking.
+Printer control works without a Community account. The app connects to your printer, an optional smart plug and GitHub for update checks. Away from home it uses the Tailscale or HTTPS address you set. If you enable printer-sent alerts, your printer sends short messages through ntfy to your configured topic.
+
+Community connects to the WarRig forum over HTTPS. You can browse public threads without signing in. If you register, your username, public bio, posts, replies and uploaded print photos can be seen by others. Saved threads and personal alerts are available through your account.
 
 | Permission | Why |
 | --- | --- |
-| Internet / network state | Connect to the printer on your network |
-| Notifications | Print alerts and the live progress notification |
+| Internet / network state | Connect to the printer on your network and access the online forum |
+| Notifications | Print alerts, live print progress and optional forum replies and @mentions |
 | Foreground service | Keep watching while the app is closed (it shows its own notification and can be stopped any time) |
 | Run at startup | Re-schedule local print-plan reminders only. No printer connection starts at boot |
 
