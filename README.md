@@ -11,9 +11,9 @@
   <img src="docs/promo/story.png" alt="Your printer, in your pocket" width="18%">
 </p>
 
-**The Android app for your QIDI 3D printer.** Watch, control and look after your printer and QIDI BOX from your phone, with safety features that keep watching even when the app is closed.
+**The Android app for your 3D printer.** Watch, control and look after your printer and QIDI BOX from your phone, with safety features that keep watching even when the app is closed.
 
-Works with official QIDI firmware, and with WarRig firmware once it is released.
+Works 3D printers running open source klipper, and with WarRig firmware once it is released. Does NOT work with bambu printers and printers running ValueOil. Auto blocks in place
 
 ![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)
 ![Version](https://img.shields.io/badge/upcoming-1.3.3-FF8709)
