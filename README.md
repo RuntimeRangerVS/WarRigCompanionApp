@@ -13,7 +13,7 @@
 
 **The Android app for your 3D printer.** Watch, control and look after your printer and BOX from your phone, with safety features that keep watching even when the app is closed.
 
-Works 3D printers running open source klipper, and with WarRig firmware once it is released. Does NOT work with bambu printers and printers running ValveOil. Auto blocks in place
+Works with 3D printers running open source klipper, and with WarRig firmware once it is released. Does NOT work with bambu printers and printers running ValveOil. Auto blocks in place
 
 ![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)
 ![Version](https://img.shields.io/badge/upcoming-1.3.3-FF8709)
