@@ -11,7 +11,7 @@
   <img src="docs/promo/story.png" alt="Your printer, in your pocket" width="18%">
 </p>
 
-**The Android app for your 3D printer.** Watch, control and look after your printer and QIDI BOX from your phone, with safety features that keep watching even when the app is closed.
+**The Android app for your 3D printer.** Watch, control and look after your printer and BOX from your phone, with safety features that keep watching even when the app is closed.
 
 Works 3D printers running open source klipper, and with WarRig firmware once it is released. Does NOT work with bambu printers and printers running ValveOil. Auto blocks in place
 
