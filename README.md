@@ -16,14 +16,14 @@
 Works with 3D printers running open source klipper, and with WarRig firmware once it is released. Does NOT work with bambu printers and printers running ValveOil. Auto blocks in place
 
 ![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)
-![Version](https://img.shields.io/badge/upcoming-1.3.4-FF8709)
+![Version](https://img.shields.io/badge/upcoming-1.3.5-FF8709)
 ![License](https://img.shields.io/badge/license-All%20rights%20reserved-lightgrey)
 
 ---
 
 ## Contents
 
-- [What's new in 1.3.4](#whats-new-in-134)
+- [What's new in 1.3.5](#whats-new-in-135)
 - [Supported printers](#supported-printers)
 - [Features](#features)
 - [Download and install](#download-and-install)
@@ -37,17 +37,24 @@ Works with 3D printers running open source klipper, and with WarRig firmware onc
 
 ---
 
-## What's new in 1.3.4
+## What's new in 1.3.5
 
-- **New look.** A new app icon and start-up screen with the WR hexagon from the WarRig printer screen. The original WarRig orange and black theme stays.
-- **Community redesigned.** One row of tabs (Showcase, Help, Ideas, News), a search box with Latest / Top and filters, cleaner post cards with tags, likes and replies, a clear Sign in button, and threads with the accepted answer pinned at the top.
-- **Calibration is one full list again,** grouped like the printer screen's Toolbox: Tools, Levelling, Tuning, and Air and drying.
-- **WarRig Toolbox tools in the app:** clean nozzle, cut filament, park head, self test, skew correction, a tuning tower for pressure advance, nozzle temperature, retraction length or speed, the air system (Auto / Cooling / Heating / Off) and drying filament on the bed.
-- **Keep calibrations for every print** on WarRig printers: pressure advance, retraction and extruder steps can now be saved, full calibration lets you pick Z tilt, bed mesh and resonance, and input shaper shows its saved result.
-- **In sync with the WarRig screen.** The new Settings → WarRig screen page shows what the printer runs and changes the screen's presets, night mode, spool turning, light, brightness and config backups, with a list of what happened on the printer.
-- **This print only.** Start print can switch bed mesh, Z tilt, filament reload and "back to the tube" for one print, and the printer screen applies it before the print starts.
-- **More print options:** the three bed mesh choices, firmware retraction, skew correction, power-loss resume, light off after print, timelapse, TMC autotune and turning off the maker's remote tunnel.
-- **Camera away from home.** The "home network only" notice is gone: the camera works through Tailscale or your https address.
+- **Everything stays in step with the printer.** The WarRig screen, Print options and Air system pages refresh every few seconds, so a change made on the printer screen or in the OrcaSlicer plugin shows straight away. Phone alerts use the same topic as the printer screen's QR code.
+- **Watch app for Wear OS.** Progress, time left and temperatures on your watch, with Pause / Resume and a hold-to-confirm Stop.
+- **My buttons.** Your own buttons on Control for any macro or G-code line, with "ask first" and "block while printing".
+- **Longer temperature graph.** 6 hours of nozzle, bed and chamber, with This print / Last hour / Last print; tap the chart to read the values at that time.
+- **BOX humidity history** for 24 hours, 7 or 30 days, with drying runs marked and an alert when a BOX stays damp.
+- **Scan a spool.** Scan the barcode or QR code on a filament box to add it to the library; the app remembers the code next time.
+- **NFC spool tags.** Tap the phone on a spool's sticker to set its slot, or write a spool from the library onto a new tag.
+- **Smarter low-filament warning.** Uses the weights in the filament library and offers another slot with the same filament if it has enough.
+- **Print report.** A photo of the finished print in History, and a Share report button.
+- **Photos in alerts** for print done, the first layer and problems.
+- **Lock screen Stop.** The live print notification now has Pause, Light and Stop print (you confirm in the app).
+- **Voice commands.** "Hey Google, open time left on WarRig", plus pause, resume, temperatures and camera. Pause and resume ask first; stopping by voice is not allowed.
+- **Printer logs.** Read and search the Klipper, Moonraker and WarRig screen logs, and share them.
+- **Error helper.** When the printer stops with an error, Home explains it in plain words and suggests what to try.
+- **More print options:** Faster probing moves, build plate choice and plate offsets, shared with the printer screen and the slicer.
+- **Printer screen mirror** is ready in the app and starts working once the WarRig printer screen supports it.
 
 ---
 
@@ -77,17 +84,20 @@ WarRig Companion talks to **Moonraker**, the service that runs alongside Klipper
 - **Picture adjustments:** brightness, contrast, saturation and more, where the camera supports them
 - **Saver mode:** a still picture every 1.5 s to save battery and Wi-Fi (off by default), and an automatic **data saver** away from home
 - **Camera resolution and frame rate** set from the app, with a backup of the old settings
-- **Live print notification:** progress bar, layer and time left on your lock screen, with **Pause / Resume** and **Light** buttons
+- **Live print notification:** progress bar, layer and time left on your lock screen, with **Pause / Resume**, **Light** and **Stop print** buttons
 - **First-layer check:** an alert with a camera photo when the first layer is done, with an option to pause after layer 1
 - **"Almost done" alert** about 10 minutes before a print finishes
 - **Print alerts:** finished, cancelled, paused (with the reason: tangle, run-out, clog …) and errors; only important events notify your phone
 - **Home-screen widget** with progress, time left and temperatures
+- **Watch app (Wear OS):** progress, time left and temperatures, with Pause / Resume and a hold-to-confirm Stop
+- **Photos in alerts** for print done, the first layer and problems
 - **Quick Settings tile:** printer state and time left in your phone's pull-down tiles; tap it to open the app
 - **Failed print watch:** alerts when the filament sensor stays empty, or the nozzle or bed falls well below its temperature mid-print. Can also pause the print
 - **Printer-sent alerts** through the free ntfy app, so they arrive even when your phone can't reach the printer
 
 ### Control
-- Nozzle, bed and chamber temperatures
+- Nozzle, bed and chamber temperatures, with a **6-hour graph** (this print, last hour, last print)
+- **My buttons:** your own buttons for any macro or G-code line
 - Part, auxiliary and chamber fans
 - **Preheat presets** for PLA, PETG, ABS/ASA and more
 - Move, home and level, with step sizes and a bed up/down pad
@@ -102,25 +112,29 @@ WarRig Companion talks to **Moonraker**, the service that runs alongside Klipper
   - **Tuning:** Live Tune, input shaper with its saved result, PID, pressure advance, flow, extruder steps, skew correction, retraction and a tuning tower (pressure advance, nozzle temperature, retraction length or speed). On WarRig printers the results can be kept for every print
   - **Air and drying:** the air system (Auto / Cooling / Heating / Off) and drying filament on the bed
 - Console for advanced users, behind a beginner warning
+- **Printer logs:** read, search and share the Klipper, Moonraker and WarRig screen logs
+- **Error helper:** explains printer errors in plain words and suggests what to try
 - Emergency stop and firmware restart
 
 ### QIDI BOX and other filament units
 - Every slot shown in its **real spool colour**, with material and brand
 - **Load, unload and eject** filament from your phone
 - **Dry while you print**, kept at a safe temperature for the loaded filament
-- **Spool-turning drying** (QIDI's own program) once all filament is ejected and the ends are secured (NOT TESTED)
+- **Spool-turning drying** (QIDI's own program) once all filament is ejected and the ends are secured
 - **Auto-dry:** starts the dryer when humidity goes over your limit, for a set time
-- Humidity and temperature for each BOX
+- Humidity and temperature for each BOX, with a **history** of up to 30 days and a damp alert
+- **Scan a spool** barcode or QR code, and **NFC spool tags** to set a slot with a tap
 - Pick which slot each colour of a print uses, matched automatically by colour and material
 - Spool notes with grams left, and **low-filament warnings**
 - **Spoolman:** if your printer uses Spoolman, see the active spool, choose another and see the weight left on every spool
 - Supports up to 4 BOXes (16 slots)
-- **Happy Hare** MMUs (ERCF, Tradrack, 3MS …) and **AFC** units (Box Turtle, Night Owl …): load, unload, eject, select, edit filament details and drying where fitted (NOT TESTED)
+- **Happy Hare** MMUs (ERCF, Tradrack, 3MS …) and **AFC** units (Box Turtle, Night Owl …): load, unload, eject, select, edit filament details and drying where fitted
 
 ### Files
 - **Share to print:** use "Share" or "Open with" in your slicer, Drive or file manager to send G-code straight to the printer
 - Upload, then print with one tap
 - **Search and sort** by name, date, size, print time or filament
+- **Print report:** a photo of the finished print and a Share report button in History
 - Slicer thumbnails, print time and filament use
 - **Layer preview:** step through a file layer by layer, seen from above, before you start it
 - **Print queue** with an "up next" banner
@@ -146,29 +160,15 @@ WarRig Companion talks to **Moonraker**, the service that runs alongside Klipper
 - **Several printers:** save, rename and switch between them, see all of them at a glance, and **find printers on your Wi-Fi** automatically
 - **WarRig Link:** add a printer by scanning its QR code, pasting its link or typing the pairing code from the printer screen, and share a saved printer as a QR code or a text message
 - **App icon shortcuts:** long-press the icon for Camera, QIDI BOX, Files or All printers
+- **Voice commands** with Google Assistant: time left, temperatures, pause, resume and camera
 - **Languages:** English, German, French, Spanish and Italian
 - **Tablet and landscape layout** with side tabs and two pages side by side, and a one-screen **dashboard** on tablets held sideways
 - **App backup and restore:** move all your settings to a new phone, with an optional weekly backup
 - **WarRig screen sync:** see the WarRig build and print macros on the printer, change the screen's presets, night mode, spool turning, light, brightness and config backups, and see what happened on the printer
 - **This print only:** bed mesh, Z tilt, filament reload and "back to the tube" for one print, applied by the printer screen
-- **Print options** shared with the printer screen: bed mesh choice, firmware retraction, skew correction, power-loss resume, light off after print, timelapse and the system switches
+- **Print options** shared with the printer screen and the OrcaSlicer plugin, kept in step live: bed mesh choice, firmware retraction, skew correction, power-loss resume, light off after print, timelapse, build plate and plate offsets, and the system switches including Faster probing moves
 - **Community forum:** Showcase, Help, Ideas and News, with likes, saved posts, accepted answers and notifications
 - **Automatic update check** when the app opens
-
-### Not tested yet
-
-These are in the app and marked **NOT TESTED** until they have been tried on a real printer:
-
-- Smart plug control (Shelly, Shelly Plus / Gen 2+, Tasmota, or a Moonraker power device): power off after a print and power cut on a heater error
-- Air filter run after ABS / ASA / PC / PA prints
-- Away-from-home access and printer-sent alerts
-- Failed print watch and pausing a failed print
-- Spoolman and layer preview
-- Spool-turning drying, Happy Hare and AFC units
-- WarRig Link QR scanning, paste link, pairing codes and sharing
-- Print watch, the tablet dashboard, app backup and restore, and the printer screen lock
-- The new Toolbox tools: clean nozzle, cut filament, park head, self test, skew correction, tuning tower, air system and drying on the bed
-- WarRig screen sync, "This print only" options and TMC autotune
 
 ---
 
@@ -260,6 +260,7 @@ Community connects to the WarRig forum over HTTPS. You can browse public threads
 | Notifications | Print alerts, live print progress and optional forum replies and @mentions |
 | Foreground service | Keep watching while the app is closed (it shows its own notification and can be stopped any time) |
 | Run at startup | Re-schedule local print-plan reminders only. No printer connection starts at boot |
+| NFC | Read and write spool tags, only while the Spool tags card is open |
 
 App backups go only where you choose to save them, and never include your control PIN or API keys.
 
@@ -297,7 +298,7 @@ Snapshots, clips, backups and timelapses are saved to your phone's **Pictures, M
 
 ## Roadmap
 
-- Tested smart plug, air filter, Spoolman and failed print watch support
+- Watch tile and complication
 - More languages
 - More printer models confirmed
 - More WarRig Firmware Mod tools as they arrive on the printer screen
