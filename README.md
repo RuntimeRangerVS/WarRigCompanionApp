@@ -24,7 +24,6 @@ Works with 3D printers running open source klipper, and with WarRig firmware onc
 ## Contents
 
 - [What's new in 1.3.4](#whats-new-in-134)
-- [What's new in 1.3.3](#whats-new-in-133)
 - [Supported printers](#supported-printers)
 - [Features](#features)
 - [Download and install](#download-and-install)
@@ -49,15 +48,6 @@ Works with 3D printers running open source klipper, and with WarRig firmware onc
 - **This print only.** Start print can switch bed mesh, Z tilt, filament reload and "back to the tube" for one print, and the printer screen applies it before the print starts.
 - **More print options:** the three bed mesh choices, firmware retraction, skew correction, power-loss resume, light off after print, timelapse, TMC autotune and turning off the maker's remote tunnel.
 - **Camera away from home.** The "home network only" notice is gone: the camera works through Tailscale or your https address.
-
----
-
-## What's new in 1.3.3
-
-- Community fixes. Fixed a crash when switching between Profile, Saved and Notifications. Forum tabs stay in place while posts refresh and Showcase photos load.
-- Printer compatibility. WarRig checks the printer’s software before connecting and blocks connections to printers running certain unsupported firmware. If verification can’t finish, tap Retry.
-- Camera startup. The “New camera options” popup no longer appears at startup. Camera settings are available on the Camera page.
-- In-app release notes. Open Settings → Updates to see what’s new. When WarRig finds a newer release, its notes replace the current ones. Older notes aren’t saved.
 
 ---
 
