@@ -19,6 +19,8 @@ Works with 3D printers running open source klipper, and with WarRig firmware onc
 ![Version](https://img.shields.io/badge/upcoming-1.3.5-FF8709)
 ![License](https://img.shields.io/badge/license-All%20rights%20reserved-lightgrey)
 
+> **Use at your own risk.** The developer takes no responsibility for any damage to your printer, its parts, your prints, your property or anything else caused by using this app. See [Disclaimer](#disclaimer).
+
 ---
 
 ## Contents
@@ -33,6 +35,7 @@ Works with 3D printers running open source klipper, and with WarRig firmware onc
 - [Privacy and permissions](#privacy-and-permissions)
 - [Troubleshooting](#troubleshooting)
 - [Roadmap](#roadmap)
+- [Disclaimer](#disclaimer)
 - [License](#license)
 
 ---
@@ -304,6 +307,21 @@ Snapshots, clips, backups and timelapses are saved to your phone's **Pictures, M
 - More WarRig Firmware Mod tools as they arrive on the printer screen
 
 Ideas and bug reports are welcome in [Issues](../../issues).
+
+---
+
+## Disclaimer
+
+WarRig Companion is provided **as is**, with no warranty of any kind. You use it at your own risk.
+
+- The developer takes **no responsibility** for any damage, loss or injury caused by using this app, including damage to your printer, toolhead, nozzle, bed, BOX, electronics, firmware or config files, failed or spoiled prints, wasted filament, fire, or damage to your home or other property.
+- The app sends commands to a real machine that heats up and moves. Never leave a printer running unattended unless you are sure it is safe, and keep a smoke alarm nearby.
+- Calibration, tuning, console commands, macros you add yourself, automatic actions, smart plug control and changes to printer settings are all done at your own risk. Check the result before printing.
+- The app does not replace your printer's own safety features. Klipper's thermal protection and the printer's hardware protections stay in charge.
+- Features that work with other printers, filament units or third-party services (Spoolman, smart plugs, ntfy, Tailscale, Google Assistant, Wear OS) depend on those working correctly, which the developer has no control over.
+- WarRig Companion is not made by, or connected to, QIDI or any other printer maker. Using it may affect your printer maker's warranty or support.
+
+By installing or using the app you accept these terms.
 
 ---
 
