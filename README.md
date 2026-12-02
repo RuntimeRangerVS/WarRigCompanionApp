@@ -16,7 +16,7 @@
 Works with 3D printers running open source klipper, and with WarRig firmware once it is released. Does NOT work with bambu printers and printers running ValveOil. Auto blocks in place
 
 ![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)
-![Version](https://img.shields.io/badge/upcoming-1.3.5-FF8709)
+![Version](https://img.shields.io/badge/upcoming-1.3.6-FF8709)
 ![License](https://img.shields.io/badge/license-All%20rights%20reserved-lightgrey)
 
 > **Use at your own risk.** The developer takes no responsibility for any damage to your printer, its parts, your prints, your property or anything else caused by using this app. See [Disclaimer](#disclaimer).
@@ -25,7 +25,7 @@ Works with 3D printers running open source klipper, and with WarRig firmware onc
 
 ## Contents
 
-- [What's new in 1.3.5](#whats-new-in-135)
+- [What's new in 1.3.6](#whats-new-in-136)
 - [Supported printers](#supported-printers)
 - [Features](#features)
 - [Download and install](#download-and-install)
@@ -40,24 +40,14 @@ Works with 3D printers running open source klipper, and with WarRig firmware onc
 
 ---
 
-## What's new in 1.3.5
+## What's new in 1.3.6
 
-- **Everything stays in step with the printer.** The WarRig screen, Print options and Air system pages refresh every few seconds, so a change made on the printer screen or in the OrcaSlicer plugin shows straight away. Phone alerts use the same topic as the printer screen's QR code.
-- **Watch app for Wear OS.** Progress, time left and temperatures on your watch, with Pause / Resume and a hold-to-confirm Stop.
-- **My buttons.** Your own buttons on Control for any macro or G-code line, with "ask first" and "block while printing".
-- **Longer temperature graph.** 6 hours of nozzle, bed and chamber, with This print / Last hour / Last print; tap the chart to read the values at that time.
-- **BOX humidity history** for 24 hours, 7 or 30 days, with drying runs marked and an alert when a BOX stays damp.
-- **Scan a spool.** Scan the barcode or QR code on a filament box to add it to the library; the app remembers the code next time.
-- **NFC spool tags.** Tap the phone on a spool's sticker to set its slot, or write a spool from the library onto a new tag.
-- **Smarter low-filament warning.** Uses the weights in the filament library and offers another slot with the same filament if it has enough.
-- **Print report.** A photo of the finished print in History, and a Share report button.
-- **Photos in alerts** for print done, the first layer and problems.
-- **Lock screen Stop.** The live print notification now has Pause, Light and Stop print (you confirm in the app).
-- **Voice commands.** "Hey Google, open time left on WarRig", plus pause, resume, temperatures and camera. Pause and resume ask first; stopping by voice is not allowed.
-- **Printer logs.** Read and search the Klipper, Moonraker and WarRig screen logs, and share them.
-- **Error helper.** When the printer stops with an error, Home explains it in plain words and suggests what to try.
-- **More print options:** Faster probing moves, build plate choice and plate offsets, shared with the printer screen and the slicer.
-- **Printer screen mirror** is ready in the app and starts working once the WarRig printer screen supports it.
+- **Start modes.** Pick Stock, Quick, Fastest or Custom in Print options, the same four as the WarRig printer screen. Each one sets the print start switches for you; the app asks first when a mode also changes Faster probing moves, because Klipper restarts.
+- **Z tilt before the nozzle clean:** one homing less at print start.
+- **TPU speed.** TPU, TPE and PEBA slow down by themselves (Off, 50% or 70%).
+- **First layer bed boost** for each plate: +5 or +10 °C for the first layer only, for a plate that grips poorly.
+- **Grams left on every BOX slot,** as counted by the printer screen after each print, shown in orange when it gets low.
+- **Clearer names** for the print options and system switches (Keep filament loaded, Faster print start, Leave filament in head, Klipper priority, Motor tuning (TMC), Maker's cloud link off, and the Print width / Print area / Whole bed mesh choices), in every language.
 
 ---
 
@@ -128,7 +118,7 @@ WarRig Companion talks to **Moonraker**, the service that runs alongside Klipper
 - Humidity and temperature for each BOX, with a **history** of up to 30 days and a damp alert
 - **Scan a spool** barcode or QR code, and **NFC spool tags** to set a slot with a tap
 - Pick which slot each colour of a print uses, matched automatically by colour and material
-- Spool notes with grams left, and **low-filament warnings**
+- **Grams left on every slot** as counted by the printer screen, spool notes, and **low-filament warnings**
 - **Spoolman:** if your printer uses Spoolman, see the active spool, choose another and see the weight left on every spool
 - Supports up to 4 BOXes (16 slots)
 - **Happy Hare** MMUs (ERCF, Tradrack, 3MS …) and **AFC** units (Box Turtle, Night Owl …): load, unload, eject, select, edit filament details and drying where fitted
@@ -169,7 +159,8 @@ WarRig Companion talks to **Moonraker**, the service that runs alongside Klipper
 - **App backup and restore:** move all your settings to a new phone, with an optional weekly backup
 - **WarRig screen sync:** see the WarRig build and print macros on the printer, change the screen's presets, night mode, spool turning, light, brightness and config backups, and see what happened on the printer
 - **This print only:** bed mesh, Z tilt, filament reload and "back to the tube" for one print, applied by the printer screen
-- **Print options** shared with the printer screen and the OrcaSlicer plugin, kept in step live: bed mesh choice, firmware retraction, skew correction, power-loss resume, light off after print, timelapse, build plate and plate offsets, and the system switches including Faster probing moves
+- **Start modes** (Stock, Quick, Fastest, Custom), the same as the printer screen
+- **Print options** shared with the printer screen and the OrcaSlicer plugin, kept in step live: bed mesh choice, Z tilt before the nozzle clean, TPU speed, first layer bed boost per plate, firmware retraction, skew correction, power-loss resume, light off after print, timelapse, build plate and plate offsets, and the system switches including Faster probing moves
 - **Community forum:** Showcase, Help, Ideas and News, with likes, saved posts, accepted answers and notifications
 - **Automatic update check** when the app opens
 
