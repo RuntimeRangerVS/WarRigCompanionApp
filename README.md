@@ -89,8 +89,7 @@ WarRig Companion talks to **Moonraker**, the service that runs alongside Klipper
 - **Printer-sent alerts** through the free ntfy app, so they arrive even when your phone can't reach the printer
 
 ### Control
-- Nozzle, bed and chamber temperatures, with a **6-hour graph** (this print, last hour, last print)
-- **My buttons:** your own buttons for any macro or G-code line
+- Nozzle, bed and chamber temperatures
 - Part, auxiliary and chamber fans
 - **Preheat presets** for PLA, PETG, ABS/ASA and more
 - Move, home and level, with step sizes and a bed up/down pad
@@ -115,7 +114,7 @@ WarRig Companion talks to **Moonraker**, the service that runs alongside Klipper
 - **Dry while you print**, kept at a safe temperature for the loaded filament
 - **Spool-turning drying** (QIDI's own program) once all filament is ejected and the ends are secured
 - **Auto-dry:** starts the dryer when humidity goes over your limit, for a set time
-- Humidity and temperature for each BOX, with a **history** of up to 30 days and a damp alert
+- Humidity and temperature for each BOX
 - **Scan a spool** barcode or QR code, and **NFC spool tags** to set a slot with a tap
 - Pick which slot each colour of a print uses, matched automatically by colour and material
 - **Grams left on every slot** as counted by the printer screen, spool notes, and **low-filament warnings**
