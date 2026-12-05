@@ -46,6 +46,7 @@ Works with 3D printers running open source klipper, and with WarRig firmware onc
 - **Printer sounds.** Beeps on the printer for print done, filament runout and errors, switched on in WarRig screen settings.
 - **Shorter Settings menu** in four groups: Printer, Alerts, Tools and App.
 - **Connection check** now sits on the System status page.
+- **Updates download inside the app** and the installer opens by itself. The downloaded file is deleted once the update is installed.
 - **Removed:** demo mode, the Wasteland theme, the Community forum, the tablet dashboard, the print planner, the calibration notebook, Spoolman, voice commands, the printer screen mirror and the old Q2 test pages.
 
 ---
@@ -157,7 +158,7 @@ WarRig Companion talks to **Moonraker**, the service that runs alongside Klipper
 - **This print only:** bed mesh, Z tilt, filament reload and "back to the tube" for one print, applied by the printer screen
 - **Start modes** (Stock, Quick, Fastest, Custom), the same as the printer screen
 - **Print options** shared with the printer screen and the OrcaSlicer plugin, kept in step live: bed mesh choice, Z tilt before the nozzle clean, TPU speed, first layer bed boost per plate, heat soak, firmware retraction, skew correction, power-loss resume, light off after print, timelapse, build plate and plate offsets, and the system switches including Faster probing moves
-- **Automatic update check** when the app opens
+- **Automatic update check** when the app opens; updates download in the app and the old file is deleted after installing
 
 ---
 
@@ -167,7 +168,7 @@ WarRig Companion talks to **Moonraker**, the service that runs alongside Klipper
 2. Open it. If Android asks, allow installing apps from your browser or file manager.
 3. Open **WarRig Companion**.
 
-The app checks for new versions each time it opens. Required updates must be installed before you carry on; you can also check by hand in **Settings → Updates**.
+The app checks for new versions each time it opens. Required updates must be installed before you carry on; you can also check by hand in **Settings → Updates**. Tap **Download update** and the installer opens when the download finishes (the first time, allow WarRig Companion to install apps). The downloaded file is deleted after the update.
 
 **Requirements:** Android 8.0 or newer, with the phone on the same network as the printer.
 
@@ -247,6 +248,7 @@ The app connects to your printer, an optional smart plug and GitHub for update c
 | Notifications | Print alerts and live print progress |
 | Foreground service | Keep watching while the app is closed (it shows its own notification and can be stopped any time) |
 | NFC | Read and write spool tags, only while the Spool tags card is open |
+| Install apps | Open the installer for an app update the app downloaded |
 
 App backups go only where you choose to save them, and never include your control PIN or API keys.
 
