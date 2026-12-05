@@ -44,6 +44,8 @@ Works with 3D printers running open source klipper, and with WarRig firmware onc
 
 - **Heat soak.** Wait 5 to 30 minutes with a hot chamber before probing, set in Print options. Home shows a countdown while it runs.
 - **Printer sounds.** Beeps on the printer for print done, filament runout and errors, switched on in WarRig screen settings.
+- **New Home layout.** Printer info is now a tab at the bottom: pull it up for firmware, CPU, memory and storage. Temperature tiles have icons and an orange edge while heating.
+- **3D spools on the BOX page.** Each slot shows a spool in its filament colour, with the slot number, material, colour name and grams left. The loaded slot is marked IN NOZZLE, and the external spool (EXT) sits next to the BOX slots. Home shows small spools too.
 - **Shorter Settings menu** in four groups: Printer, Alerts, Tools and App.
 - **Connection check** now sits on the System status page.
 - **Updates download inside the app** and the installer opens by itself. The downloaded file is deleted once the update is installed.
@@ -95,7 +97,7 @@ WarRig Companion talks to **Moonraker**, the service that runs alongside Klipper
 - Move, home and level, with step sizes and a bed up/down pad
 - Speed, flow and live Z offset (babystep)
 - Case light on/off, including Klipper pin and LED-strip lights
-- **Printer info card** on Home: firmware, Klipper and Moonraker versions, CPU temperature and load, memory and storage at a glance; tap for full details
+- **Printer info tab** at the bottom of Home: CPU temperature and memory at a glance; pull it up for firmware, Klipper and Moonraker versions, load, storage and more
 - **Skip a failed part mid-print** (exclude object) from a plate map
 - **Live Tune:** adjust flow, speed, pressure advance and Z offset mid-print and see the effect straight away
 - **Calibration** in one list, grouped like the WarRig printer screen's Toolbox:
@@ -109,7 +111,7 @@ WarRig Companion talks to **Moonraker**, the service that runs alongside Klipper
 - Emergency stop and firmware restart
 
 ### QIDI BOX and other filament units
-- Every slot shown in its **real spool colour**, with material and brand
+- Every slot, and the external spool, shown as a **3D spool in its real filament colour**, with material, colour name and grams left; the loaded slot is marked IN NOZZLE
 - **Load, unload and eject** filament from your phone
 - **Dry while you print**, kept at a safe temperature for the loaded filament
 - **Spool-turning drying** (QIDI's own program) once all filament is ejected and the ends are secured
