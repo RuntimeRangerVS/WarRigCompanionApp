@@ -16,7 +16,7 @@
 Works with 3D printers running open source klipper, and with WarRig firmware once it is released. Does NOT work with bambu printers and printers running ValveOil. Auto blocks in place
 
 ![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)
-![Version](https://img.shields.io/badge/upcoming-1.3.6-FF8709)
+![Version](https://img.shields.io/badge/upcoming-1.3.7-FF8709)
 ![License](https://img.shields.io/badge/license-All%20rights%20reserved-lightgrey)
 
 > **Use at your own risk.** The developer takes no responsibility for any damage to your printer, its parts, your prints, your property or anything else caused by using this app. See [Disclaimer](#disclaimer).
@@ -25,7 +25,7 @@ Works with 3D printers running open source klipper, and with WarRig firmware onc
 
 ## Contents
 
-- [What's new in 1.3.6](#whats-new-in-136)
+- [What's new in 1.3.7](#whats-new-in-137)
 - [Supported printers](#supported-printers)
 - [Features](#features)
 - [Download and install](#download-and-install)
@@ -40,14 +40,13 @@ Works with 3D printers running open source klipper, and with WarRig firmware onc
 
 ---
 
-## What's new in 1.3.6
+## What's new in 1.3.7
 
-- **Start modes.** Pick Stock, Quick, Fastest or Custom in Print options, the same four as the WarRig printer screen. Each one sets the print start switches for you; the app asks first when a mode also changes Faster probing moves, because Klipper restarts.
-- **Z tilt before the nozzle clean:** one homing less at print start.
-- **TPU speed.** TPU, TPE and PEBA slow down by themselves (Off, 50% or 70%).
-- **First layer bed boost** for each plate: +5 or +10 °C for the first layer only, for a plate that grips poorly.
-- **Grams left on every BOX slot,** as counted by the printer screen after each print, shown in orange when it gets low.
-- **Clearer names** for the print options and system switches (Keep filament loaded, Faster print start, Leave filament in head, Klipper priority, Motor tuning (TMC), Maker's cloud link off, and the Print width / Print area / Whole bed mesh choices), in every language.
+- **Heat soak.** Wait 5 to 30 minutes with a hot chamber before probing, set in Print options. Home shows a countdown while it runs.
+- **Printer sounds.** Beeps on the printer for print done, filament runout and errors, switched on in WarRig screen settings.
+- **Shorter Settings menu** in four groups: Printer, Alerts, Tools and App.
+- **Connection check** now sits on the System status page.
+- **Removed:** demo mode, the Wasteland theme, the Community forum, the tablet dashboard, the print planner, the calibration notebook, Spoolman, voice commands, the printer screen mirror and the old Q2 test pages.
 
 ---
 
@@ -118,7 +117,6 @@ WarRig Companion talks to **Moonraker**, the service that runs alongside Klipper
 - **Scan a spool** barcode or QR code, and **NFC spool tags** to set a slot with a tap
 - Pick which slot each colour of a print uses, matched automatically by colour and material
 - **Grams left on every slot** as counted by the printer screen, spool notes, and **low-filament warnings**
-- **Spoolman:** if your printer uses Spoolman, see the active spool, choose another and see the weight left on every spool
 - Supports up to 4 BOXes (16 slots)
 - **Happy Hare** MMUs (ERCF, Tradrack, 3MS …) and **AFC** units (Box Turtle, Night Owl …): load, unload, eject, select, edit filament details and drying where fitted
 
@@ -152,15 +150,13 @@ WarRig Companion talks to **Moonraker**, the service that runs alongside Klipper
 - **Several printers:** save, rename and switch between them, see all of them at a glance, and **find printers on your Wi-Fi** automatically
 - **WarRig Link:** add a printer by scanning its QR code, pasting its link or typing the pairing code from the printer screen, and share a saved printer as a QR code or a text message
 - **App icon shortcuts:** long-press the icon for Camera, QIDI BOX, Files or All printers
-- **Voice commands** with Google Assistant: time left, temperatures, pause, resume and camera
 - **Languages:** English, German, French, Spanish and Italian
-- **Tablet and landscape layout** with side tabs and two pages side by side, and a one-screen **dashboard** on tablets held sideways
+- **Tablet and landscape layout** with side tabs and two pages side by side
 - **App backup and restore:** move all your settings to a new phone, with an optional weekly backup
-- **WarRig screen sync:** see the WarRig build and print macros on the printer, change the screen's presets, night mode, spool turning, light, brightness and config backups, and see what happened on the printer
+- **WarRig screen sync:** see the WarRig build and print macros on the printer, change the screen's presets, night mode, printer sounds, spool turning, light, brightness and config backups, and see what happened on the printer
 - **This print only:** bed mesh, Z tilt, filament reload and "back to the tube" for one print, applied by the printer screen
 - **Start modes** (Stock, Quick, Fastest, Custom), the same as the printer screen
-- **Print options** shared with the printer screen and the OrcaSlicer plugin, kept in step live: bed mesh choice, Z tilt before the nozzle clean, TPU speed, first layer bed boost per plate, firmware retraction, skew correction, power-loss resume, light off after print, timelapse, build plate and plate offsets, and the system switches including Faster probing moves
-- **Community forum:** Showcase, Help, Ideas and News, with likes, saved posts, accepted answers and notifications
+- **Print options** shared with the printer screen and the OrcaSlicer plugin, kept in step live: bed mesh choice, Z tilt before the nozzle clean, TPU speed, first layer bed boost per plate, heat soak, firmware retraction, skew correction, power-loss resume, light off after print, timelapse, build plate and plate offsets, and the system switches including Faster probing moves
 - **Automatic update check** when the app opens
 
 ---
@@ -243,16 +239,13 @@ Settings is a short menu. Tap a row to open its page.
 
 ## Privacy and permissions
 
-Printer control works without a Community account. The app connects to your printer, an optional smart plug and GitHub for update checks. Away from home it uses the Tailscale or HTTPS address you set. If you enable printer-sent alerts, your printer sends short messages through ntfy to your configured topic.
-
-Community connects to the WarRig forum over HTTPS. You can browse public threads without signing in. If you register, your username, public bio, posts, replies and uploaded print photos can be seen by others. Saved threads and personal alerts are available through your account.
+The app connects to your printer, an optional smart plug and GitHub for update checks. Away from home it uses the Tailscale or HTTPS address you set. If you enable printer-sent alerts, your printer sends short messages through ntfy to your configured topic.
 
 | Permission | Why |
 | --- | --- |
-| Internet / network state | Connect to the printer on your network and access the online forum |
-| Notifications | Print alerts, live print progress and optional forum replies and @mentions |
+| Internet / network state | Connect to the printer on your network |
+| Notifications | Print alerts and live print progress |
 | Foreground service | Keep watching while the app is closed (it shows its own notification and can be stopped any time) |
-| Run at startup | Re-schedule local print-plan reminders only. No printer connection starts at boot |
 | NFC | Read and write spool tags, only while the Spool tags card is open |
 
 App backups go only where you choose to save them, and never include your control PIN or API keys.
@@ -308,7 +301,7 @@ WarRig Companion is provided **as is**, with no warranty of any kind. You use it
 - The app sends commands to a real machine that heats up and moves. Never leave a printer running unattended unless you are sure it is safe, and keep a smoke alarm nearby.
 - Calibration, tuning, console commands, macros you add yourself, automatic actions, smart plug control and changes to printer settings are all done at your own risk. Check the result before printing.
 - The app does not replace your printer's own safety features. Klipper's thermal protection and the printer's hardware protections stay in charge.
-- Features that work with other printers, filament units or third-party services (Spoolman, smart plugs, ntfy, Tailscale, Google Assistant, Wear OS) depend on those working correctly, which the developer has no control over.
+- Features that work with other printers, filament units or third-party services (smart plugs, ntfy, Tailscale, Wear OS) depend on those working correctly, which the developer has no control over.
 - WarRig Companion is not made by, or connected to, QIDI or any other printer maker. Using it may affect your printer maker's warranty or support.
 
 By installing or using the app you accept these terms.
