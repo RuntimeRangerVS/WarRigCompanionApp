@@ -19,6 +19,8 @@ Works with 3D printers running open source klipper, and with WarRig firmware onc
 ![Version](https://img.shields.io/badge/upcoming-1.3.7-FF8709)
 ![License](https://img.shields.io/badge/license-All%20rights%20reserved-lightgrey)
 
+<a href="https://buymeacoffee.com/warrigdev"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black&style=for-the-badge" alt="Buy me a coffee"></a>
+
 > **Use at your own risk.** The developer takes no responsibility for any damage to your printer, its parts, your prints, your property or anything else caused by using this app. See [Disclaimer](#disclaimer).
 
 ---
@@ -35,6 +37,7 @@ Works with 3D printers running open source klipper, and with WarRig firmware onc
 - [Privacy and permissions](#privacy-and-permissions)
 - [Troubleshooting](#troubleshooting)
 - [Roadmap](#roadmap)
+- [Support the project](#support-the-project)
 - [Disclaimer](#disclaimer)
 - [License](#license)
 
@@ -294,6 +297,14 @@ Snapshots, clips, backups and timelapses are saved to your phone's **Pictures, M
 - More WarRig Firmware Mod tools as they arrive on the printer screen
 
 Ideas and bug reports are welcome in [Issues](../../issues).
+
+---
+
+## Support the project
+
+WarRig Companion is free. If it helps you, you can buy me a coffee:
+
+<a href="https://buymeacoffee.com/warrigdev"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black&style=for-the-badge" alt="Buy me a coffee"></a>
 
 ---
 
