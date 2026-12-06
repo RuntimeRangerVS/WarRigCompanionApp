@@ -28,7 +28,6 @@ Works with 3D printers running open source klipper, and with WarRig firmware onc
 ## Contents
 
 - [What's new in 1.3.8](#whats-new-in-138)
-- [1.3.7](#137)
 - [Supported printers](#supported-printers)
 - [Features](#features)
 - [Download and install](#download-and-install)
@@ -48,17 +47,6 @@ Works with 3D printers running open source klipper, and with WarRig firmware onc
 
 - **Sharper 3D spools.** New spool pictures on the BOX page and the filament strip, crisp on every screen size.
 - **Any Klipper printer.** The app works with any printer running Klipper. Printers running ValveOil are still blocked.
-
-### 1.3.7
-
-- **Heat soak.** Wait 5 to 30 minutes with a hot chamber before probing, set in Print options. Home shows a countdown while it runs.
-- **Printer sounds.** Beeps on the printer for print done, filament runout and errors, switched on in WarRig screen settings.
-- **New Home layout.** Printer info is now a tab at the bottom: pull it up for firmware, CPU, memory and storage. Temperature tiles have icons and an orange edge while heating.
-- **3D spools on the BOX page.** Each slot shows a spool in its filament colour, with the slot number, material, colour name and grams left. The loaded slot is marked IN NOZZLE, and the external spool (EXT) sits next to the BOX slots. Home shows small spools too.
-- **Shorter Settings menu** in four groups: Printer, Alerts, Tools and App.
-- **Connection check** now sits on the System status page.
-- **Updates download inside the app** and the installer opens by itself. The downloaded file is deleted once the update is installed.
-- **Removed:** demo mode, the Wasteland theme, the Community forum, the tablet dashboard, the print planner, the calibration notebook, Spoolman, voice commands, the printer screen mirror and the old Q2 test pages.
 
 ---
 
