@@ -16,7 +16,7 @@
 Works with 3D printers running open source klipper, and with WarRig firmware once it is released. Does NOT work with bambu printers and printers running ValveOil. Auto blocks in place
 
 ![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)
-![Version](https://img.shields.io/badge/upcoming-1.3.7-FF8709)
+![Version](https://img.shields.io/badge/upcoming-1.3.8-FF8709)
 ![License](https://img.shields.io/badge/license-All%20rights%20reserved-lightgrey)
 
 <a href="https://buymeacoffee.com/warrigdev"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black&style=for-the-badge" alt="Buy me a coffee"></a>
@@ -27,7 +27,8 @@ Works with 3D printers running open source klipper, and with WarRig firmware onc
 
 ## Contents
 
-- [What's new in 1.3.7](#whats-new-in-137)
+- [What's new in 1.3.8](#whats-new-in-138)
+- [1.3.7](#137)
 - [Supported printers](#supported-printers)
 - [Features](#features)
 - [Download and install](#download-and-install)
@@ -43,7 +44,12 @@ Works with 3D printers running open source klipper, and with WarRig firmware onc
 
 ---
 
-## What's new in 1.3.7
+## What's new in 1.3.8
+
+- **Sharper 3D spools.** New spool pictures on the BOX page and the filament strip, crisp on every screen size.
+- **Any Klipper printer.** The app works with any printer running Klipper. Printers running ValveOil are still blocked.
+
+### 1.3.7
 
 - **Heat soak.** Wait 5 to 30 minutes with a hot chamber before probing, set in Print options. Home shows a countdown while it runs.
 - **Printer sounds.** Beeps on the printer for print done, filament runout and errors, switched on in WarRig screen settings.
