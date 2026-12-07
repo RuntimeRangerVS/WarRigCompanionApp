@@ -47,6 +47,10 @@ Works with 3D printers running open source klipper, and with WarRig firmware onc
 
 - **Sharper 3D spools.** New spool pictures on the BOX page and the filament strip, crisp on every screen size.
 - **Any Klipper printer.** The app works with any printer running Klipper. Printers running ValveOil are still blocked.
+- **Bed cooling and filament changes on Home.** While a print starts, Home shows when the bed is cooling down to the print's temperature and each filament change (from which slot to which, changing or flushing).
+- **Speed per object.** Set one part on the plate to 100, 75, 50 or 30 % - the others keep the print speed.
+- **Board fan.** Live board fan speed and board temperature on the Fans page, and a quieter idle speed in Settings › Print › System.
+- **External spool for extra filaments.** When a file uses more filaments than the box has slots, Start print shows the extra one coming from the external spool (EXT).
 
 ---
 
