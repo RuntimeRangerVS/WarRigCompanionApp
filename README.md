@@ -16,7 +16,7 @@
 Works with 3D printers running open source klipper, and with WarRig firmware once it is released. Does NOT work with bambu printers and printers running ValveOil. Auto blocks in place
 
 ![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)
-![Version](https://img.shields.io/badge/upcoming-1.4.0-FF8709)
+![Version](https://img.shields.io/badge/upcoming-1.4.1-FF8709)
 ![License](https://img.shields.io/badge/license-All%20rights%20reserved-lightgrey)
 
 <a href="https://buymeacoffee.com/warrigdev"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black&style=for-the-badge" alt="Buy me a coffee"></a>
@@ -27,7 +27,7 @@ Works with 3D printers running open source klipper, and with WarRig firmware onc
 
 ## Contents
 
-- [What's new in 1.4.0](#whats-new-in-140)
+- [What's new in 1.4.1](#whats-new-in-141)
 - [Supported printers](#supported-printers)
 - [Features](#features)
 - [Download and install](#download-and-install)
@@ -43,12 +43,10 @@ Works with 3D printers running open source klipper, and with WarRig firmware onc
 
 ---
 
-## What's new in 1.4.0
+## What's new in 1.4.1
 
-- **Easier to connect.** Scan the QR code on the printer screen (Settings › Wi-Fi › Remote access & phone alerts) straight from Home when no printer is saved, from the top of the printer list, or when the saved printer can't be reached (new Wi-Fi or address).
-- **Weekly health report.** WarRig V1.1 sends a short summary of the last 7 days once a week; the app shows it with the printer's events.
-- **New screen switches.** Sleep while printing and Weekly health report.
-- **Fix.** The board fan setting no longer disappears after the app refreshes its settings.
+- **Time left matches the printer.** The app now works out time left the same way as the WarRig printer screen: it starts from the slicer's estimate (at the current speed) and uses the real rate as the print goes on.
+- **Time left from the start.** Shown from the very start of a print and while paused, on Home, the camera page, notifications, the widget and the watch.
 
 ---
 
