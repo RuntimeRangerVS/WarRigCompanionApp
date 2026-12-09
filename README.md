@@ -16,7 +16,7 @@
 Works with 3D printers running open source klipper, and with WarRig firmware once it is released. Does NOT work with bambu printers and printers running ValveOil. Auto blocks in place
 
 ![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)
-![Version](https://img.shields.io/badge/upcoming-1.3.9-FF8709)
+![Version](https://img.shields.io/badge/upcoming-1.4.0-FF8709)
 ![License](https://img.shields.io/badge/license-All%20rights%20reserved-lightgrey)
 
 <a href="https://buymeacoffee.com/warrigdev"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black&style=for-the-badge" alt="Buy me a coffee"></a>
@@ -27,7 +27,7 @@ Works with 3D printers running open source klipper, and with WarRig firmware onc
 
 ## Contents
 
-- [What's new in 1.3.9](#whats-new-in-139)
+- [What's new in 1.4.0](#whats-new-in-140)
 - [Supported printers](#supported-printers)
 - [Features](#features)
 - [Download and install](#download-and-install)
@@ -43,12 +43,12 @@ Works with 3D printers running open source klipper, and with WarRig firmware onc
 
 ---
 
-## What's new in 1.3.9
+## What's new in 1.4.0
 
-- **Bed cooling and filament changes on Home.** While a print starts, Home shows when the bed is cooling down to the print's temperature and each filament change (from which slot to which, changing or flushing).
-- **Speed per object.** Set one part on the plate to 100, 75, 50 or 30 % - the others keep the print speed.
-- **Board fan.** Live board fan speed and board temperature on the Fans page, and a quieter idle speed in Settings › Print › System.
-- **External spool for extra filaments.** When a file uses more filaments than the box has slots, Start print shows the extra one coming from the external spool (EXT).
+- **Easier to connect.** Scan the QR code on the printer screen (Settings › Wi-Fi › Remote access & phone alerts) straight from Home when no printer is saved, from the top of the printer list, or when the saved printer can't be reached (new Wi-Fi or address).
+- **Weekly health report.** WarRig V1.1 sends a short summary of the last 7 days once a week; the app shows it with the printer's events.
+- **New screen switches.** Sleep while printing and Weekly health report.
+- **Fix.** The board fan setting no longer disappears after the app refreshes its settings.
 
 ---
 
