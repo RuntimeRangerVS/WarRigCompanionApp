@@ -16,7 +16,7 @@
 Works with 3D printers running open source klipper, and with WarRig firmware once it is released. Does NOT work with bambu printers and printers running ValveOil. Auto blocks in place
 
 ![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)
-![Version](https://img.shields.io/badge/upcoming-1.4.3-FF8709)
+![Version](https://img.shields.io/badge/upcoming-1.4.4-FF8709)
 ![License](https://img.shields.io/badge/license-All%20rights%20reserved-lightgrey)
 
 <a href="https://buymeacoffee.com/warrigdev"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black&style=for-the-badge" alt="Buy me a coffee"></a>
@@ -27,7 +27,7 @@ Works with 3D printers running open source klipper, and with WarRig firmware onc
 
 ## Contents
 
-- [What's new in 1.4.3](#whats-new-in-143)
+- [What's new in 1.4.4](#whats-new-in-144)
 - [Supported printers](#supported-printers)
 - [Features](#features)
 - [Download and install](#download-and-install)
@@ -43,12 +43,11 @@ Works with 3D printers running open source klipper, and with WarRig firmware onc
 
 ---
 
-## What's new in 1.4.3
+## What's new in 1.4.4
 
-- **Time left matches WarRig V1.3.13.** The measured rate now counts from the end of the print start (heating, Z tilt, bed mesh, heat soak), the same as the printer screen, so a long print start no longer gives far too much time left. Also on the Print farm.
-- **Nozzle in printer info.** The printer info tab on Home shows the nozzle set on the printer screen, for example 0.4 mm hardened steel.
-
----
+- **Camera resolution only offers sizes your camera supports.** The list comes from the camera itself, so you can't pick one it can't do.
+- **Camera put back by itself.** After a change, the app checks the camera gives a picture. If it doesn't, the old setting goes back on.
+- **Put back previous camera settings.** A new button restores the camera settings from before the last change, for a camera that stays blank.
 
 ## Supported printers
 
