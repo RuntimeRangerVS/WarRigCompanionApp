@@ -47,6 +47,8 @@ Works with 3D printers running open source klipper, and with WarRig firmware onc
 
 - **No more scanning again after an update.** After an app update or a WarRig update, the app used to give up if the printer was still starting, so the QR code had to be scanned again. It now keeps retrying until the printer is ready.
 - **Printer key kept.** A printer key that comes with a WarRig Link is kept for that printer.
+- **Print farm.** A new Farm tab on the bottom bar shows every printer numbered (#1, #2…) with progress, time left and problems on one screen, plus the job queue. Tap a printer to switch to it. Replaces the old All printers page.
+- **Printer order.** Tap a printer's number in the printer list to move it up or down; the farm numbers follow the list.
 
 ---
 
