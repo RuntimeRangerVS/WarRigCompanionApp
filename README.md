@@ -52,7 +52,10 @@ Works with 3D printers running open source klipper, and with WarRig firmware onc
 - **More for print farms.** Print one file on several idle printers at once (copied over where missing, with a plate check), camera pictures on each printer, done-at times and finishing-first sorting, BOX colours per printer, pause all / lights off / cool down idle printers, farm stats from each printer's history, and one farm alert while the app is closed.
 - **Chosen printer on Home.** Home shows the chosen printer's number and name; tap it to switch.
 - **Back arrows** on every page, including the printer list.
-- **Tidier Settings.** Upkeep and Statistics stay on Home only.
+- **Tidier Settings.** Three groups (Printer, Alerts, App); Upkeep and Statistics stay on Home only; photos in alerts and printer logs moved into Notifications and System status.
+- **WarRig options locked when WarRig isn't running.** If the printer has WarRig but its screen isn't running (for example the stock screen), WarRig options are locked and nothing is changed.
+- **External spool Retract.** Pulls the filament back out of the extruder gears without cutting it, for TPU or a cold pull (WarRig print macros revision 60).
+- **Motor tuning (TMC) removed**, matching WarRig.
 
 ---
 
