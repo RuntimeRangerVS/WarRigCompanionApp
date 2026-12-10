@@ -49,6 +49,10 @@ Works with 3D printers running open source klipper, and with WarRig firmware onc
 - **Printer key kept.** A printer key that comes with a WarRig Link is kept for that printer.
 - **Print farm.** A new Farm tab on the bottom bar shows every printer numbered (#1, #2…) with progress, time left and problems on one screen, plus the job queue. Tap a printer to switch to it. Replaces the old All printers page.
 - **Printer order.** Tap a printer's number in the printer list to move it up or down; the farm numbers follow the list.
+- **More for print farms.** Print one file on several idle printers at once (copied over where missing, with a plate check), camera pictures on each printer, done-at times and finishing-first sorting, BOX colours per printer, pause all / lights off / cool down idle printers, farm stats from each printer's history, and one farm alert while the app is closed.
+- **Chosen printer on Home.** Home shows the chosen printer's number and name; tap it to switch.
+- **Back arrows** on every page, including the printer list.
+- **Tidier Settings.** Upkeep and Statistics stay on Home only.
 
 ---
 
