@@ -49,10 +49,11 @@ Works with 3D printers running open source klipper, and with WarRig firmware onc
 - **Printer key kept.** A printer key that comes with a WarRig Link is kept for that printer.
 - **Print farm.** A new Farm tab on the bottom bar shows every printer numbered (#1, #2…) with progress, time left and problems on one screen, plus the job queue. Tap a printer to switch to it. Replaces the old All printers page.
 - **Printer order.** Tap a printer's number in the printer list to move it up or down; the farm numbers follow the list.
-- **More for print farms.** Print one file on several idle printers at once (copied over where missing, with a plate check), camera pictures on each printer, done-at times and finishing-first sorting, BOX colours per printer, pause all / lights off / cool down idle printers, farm stats from each printer's history, and one farm alert while the app is closed.
+- **More for print farms.** Print one file on several idle printers at once (copied over where missing, with a plate check), camera pictures on each printer, done-at times and finishing-first sorting, BOX colours per printer, pause all and one lights on/off button for every printer, and the job queue, farm stats and farm alerts from the icons at the top of the page.
 - **Chosen printer on Home.** Home shows the chosen printer's number and name; tap it to switch.
-- **Back arrows** on every page, including the printer list.
-- **Tidier Settings.** Three groups (Printer, Alerts, App); Upkeep and Statistics stay on Home only; photos in alerts and printer logs moved into Notifications and System status.
+- **One back arrow** next to WarRig Companion on every page, including the printer list; inside a Settings page it goes back to Settings.
+- **Clear print history.** A Clear button on Print history deletes the printer's job history, with the option to reset the totals too.
+- **Shorter Settings.** Three groups: Printer, Alerts and App. Photos in alerts moved into Notifications and the connection check into Connection. Removed: WarRig screen, System status, Printer logs, Language (the app follows the phone's language) and Exit app. Upkeep and Statistics are on Home.
 - **WarRig options locked when WarRig isn't running.** If the printer has WarRig but its screen isn't running (for example the stock screen), WarRig options are locked and nothing is changed.
 - **External spool Retract.** Pulls the filament back out of the extruder gears without cutting it, for TPU or a cold pull (WarRig print macros revision 60).
 - **Motor tuning (TMC) removed**, matching WarRig.
@@ -112,7 +113,7 @@ WarRig Companion talks to **Moonraker**, the service that runs alongside Klipper
   - **Tuning:** Live Tune, input shaper with its saved result, PID, pressure advance, flow, extruder steps, skew correction, retraction and a tuning tower (pressure advance, nozzle temperature, retraction length or speed). On WarRig printers the results can be kept for every print
   - **Air and drying:** the air system (Auto / Cooling / Heating / Off) and drying filament on the bed
 - Console for advanced users, behind a beginner warning
-- **Printer logs:** read, search and share the Klipper, Moonraker and WarRig screen logs
+- **Printer logs:** after a failed print, read, search and share the Klipper, Moonraker and WarRig screen logs
 - **Error helper:** explains printer errors in plain words and suggests what to try
 - Emergency stop and firmware restart
 
@@ -156,13 +157,12 @@ WarRig Companion talks to **Moonraker**, the service that runs alongside Klipper
 - **Maintenance reminders** based on print hours, for example plate, rods, nozzle and belts, with your own intervals
 - **Settings backup:** copies the printer's config files to `Downloads/WarRig` on your phone. Read-only on the printer
 - **Weekly backup** and **automatic timelapse download** (optional)
-- **Several printers:** save, rename and switch between them, see all of them at a glance, and **find printers on your Wi-Fi** automatically
+- **Several printers:** save, rename, order and switch between them, see all of them on the **Print farm** tab, and **find printers on your Wi-Fi** automatically
 - **WarRig Link:** add a printer by scanning its QR code, pasting its link or typing the pairing code from the printer screen, and share a saved printer as a QR code or a text message
-- **App icon shortcuts:** long-press the icon for Camera, QIDI BOX, Files or All printers
-- **Languages:** English, German, French, Spanish and Italian
+- **App icon shortcuts:** long-press the icon for Camera, QIDI BOX, Files or Print farm
+- **Languages:** follows your phone: English, German, French, Spanish and Italian
 - **Tablet and landscape layout** with side tabs and two pages side by side
 - **App backup and restore:** move all your settings to a new phone, with an optional weekly backup
-- **WarRig screen sync:** see the WarRig build and print macros on the printer, change the screen's presets, night mode, printer sounds, spool turning, light, brightness and config backups, and see what happened on the printer
 - **This print only:** bed mesh, Z tilt, filament reload and "back to the tube" for one print, applied by the printer screen
 - **Start modes** (Stock, Quick, Fastest, Custom), the same as the printer screen
 - **Print options** shared with the printer screen and the OrcaSlicer plugin, kept in step live: bed mesh choice, Z tilt before the nozzle clean, TPU speed, first layer bed boost per plate, heat soak, firmware retraction, skew correction, power-loss resume, light off after print, timelapse, build plate and plate offsets, and the system switches including Faster probing moves
@@ -184,19 +184,18 @@ The app checks for new versions each time it opens. Required updates must be ins
 
 ## First start
 
-1. When the app opens, tap **Add a printer**, **Scan WarRig Link QR code** or **Pairing code** to use the code on the printer screen, **Paste link** for a link someone sent you, or **Find printers on this Wi-Fi** to search automatically.
+1. When the app opens, tap **Scan QR code** (on the printer: Settings › Wi-Fi › Remote access & phone alerts), **Add a printer** or **Pairing code** to use the code on the printer screen, **Paste link** for a link someone sent you, or **Find printers on this Wi-Fi** to search automatically.
 2. Enter a name and the printer's IP address, for example `192.168.0.66`. You'll find it on the printer screen under network / Wi-Fi settings. Port `7125` is added automatically.
 3. Tap the printer to connect. To skip this screen next time, tick **Connect to the last printer automatically**.
 4. Optional: in **Settings → Notifications** turn on **Print alerts**, and allow notifications when Android asks.
-5. Optional: pick a language in **Settings → Language**. By default the app follows your phone.
 
-If your Moonraker needs an API key, add it in **Settings → Connection**. The key is kept in memory only and never saved on the phone.
+If your Moonraker needs an API key, add it in **Settings → Connection**. A typed key is kept in memory only; a key from a WarRig Link or the access code is kept for that printer in the app's private storage.
 
 ### WarRig Link
 
 A WarRig Link holds a printer's name, home address and, if set, its away-from-home address, so you never have to type an IP address.
 
-- **Scan:** tap **Scan WarRig Link QR code** in the printer list, or point your phone's camera app at the code.
+- **Scan:** tap **Scan printer QR code** at the top of the printer list, or point your phone's camera app at the code.
 - **Paste:** copy a WarRig Link, or a message with one in it, and tap **Paste link**. You can also share the message straight to WarRig Companion.
 - **Pairing code:** tap **Pairing code** and type the code from the WarRig printer screen, such as `WR-4K7Q`. The phone must be on the same Wi-Fi as the printer.
 - Check the details, rename the printer if you like, then tap **Add and connect**. A printer you already have is updated instead of added twice.
@@ -219,20 +218,19 @@ Only Tailscale addresses and https addresses are accepted, so your printer is ne
 
 Settings is a short menu. Tap a row to open its page.
 
-| Page | What's there |
-| --- | --- |
-| Printers (top card) | Switch, add, rename, edit and share printers (WarRig Link QR codes), including the away-from-home address |
-| Connection | API key and the features found on your printer |
-| WarRig screen | What the printer runs, the screen's presets, night mode, spool turning, light, brightness and config backups, and what happened on the printer |
-| Firmware restart | Restart Klipper after an emergency stop or error |
-| Notifications | Print alerts, keep watching in the background, printer-sent alerts (ntfy) |
-| During a print | Live notification, first-layer check, pause after first layer, almost done, after-print actions (light off, chamber heater off, BOX dryer off), and the printer's Print options and system switches |
-| Safety | Heater guard, stuck print alert, failed print watch, PLA chamber limit, motion lock, heater-error power cut, control PIN, printer screen lock |
-| Automatic | Auto-dry, air filter, power off after print, clear-the-plate alert, light with camera, weekly backup, save timelapses, smart plug |
-| Upkeep reminders / Statistics | Maintenance reminders, print statistics and print cost prices |
-| Backups | Copy the printer's settings to your phone, and back up or restore this app's own settings |
-| Language | Phone language, English, German, French, Spanish or Italian |
-| Updates | Check for a new version |
+| Group | Row | What's there |
+| --- | --- | --- |
+| Printer | Your printer | Switch, add, order, rename, edit and share printers (WarRig Link QR codes), including the away-from-home address |
+| Printer | Print options | Live notification, first-layer check, pause after first layer, almost done, after-print actions, and the printer's WarRig print options and system switches |
+| Printer | Firmware restart | Restart Klipper after an emergency stop or error |
+| Alerts | Notifications | Print alerts, keep watching in the background, printer-sent alerts (ntfy) and photos in alerts |
+| Alerts | Safety | Heater guard, stuck print alert, failed print watch, PLA chamber limit, motion lock, heater-error power cut, control PIN, printer screen lock |
+| Alerts | Automatic | Auto-dry, air filter, power off after print, clear-the-plate alert, light with camera, weekly backup, save timelapses, smart plug |
+| App | Connection | Connection check, API key and the features found on your printer |
+| App | Backups | Copy the printer's settings to your phone, and back up or restore this app's own settings |
+| App | Updates | Check for a new version |
+
+Upkeep reminders and Statistics open from Home. The app uses your phone's language.
 
 ---
 
