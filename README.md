@@ -16,7 +16,7 @@
 Works with 3D printers running open source klipper, and with WarRig firmware once it is released. Does NOT work with bambu printers and printers running ValveOil. Auto blocks in place
 
 ![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)
-![Version](https://img.shields.io/badge/upcoming-1.4.2-FF8709)
+![Version](https://img.shields.io/badge/upcoming-1.4.3-FF8709)
 ![License](https://img.shields.io/badge/license-All%20rights%20reserved-lightgrey)
 
 <a href="https://buymeacoffee.com/warrigdev"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black&style=for-the-badge" alt="Buy me a coffee"></a>
@@ -27,7 +27,7 @@ Works with 3D printers running open source klipper, and with WarRig firmware onc
 
 ## Contents
 
-- [What's new in 1.4.2](#whats-new-in-142)
+- [What's new in 1.4.3](#whats-new-in-143)
 - [Supported printers](#supported-printers)
 - [Features](#features)
 - [Download and install](#download-and-install)
@@ -43,20 +43,10 @@ Works with 3D printers running open source klipper, and with WarRig firmware onc
 
 ---
 
-## What's new in 1.4.2
+## What's new in 1.4.3
 
-- **No more scanning again after an update.** After an app update or a WarRig update, the app used to give up if the printer was still starting, so the QR code had to be scanned again. It now keeps retrying until the printer is ready.
-- **Printer key kept.** A printer key that comes with a WarRig Link is kept for that printer.
-- **Print farm.** A new Farm tab on the bottom bar shows every printer numbered (#1, #2…) with progress, time left and problems on one screen, plus the job queue. Tap a printer to switch to it. Replaces the old All printers page.
-- **Printer order.** Tap a printer's number in the printer list to move it up or down; the farm numbers follow the list.
-- **More for print farms.** Print one file on several idle printers at once (copied over where missing, with a plate check), camera pictures on each printer, done-at times and finishing-first sorting, BOX colours per printer, pause all and one lights on/off button for every printer, and the job queue, farm stats and farm alerts from the icons at the top of the page.
-- **Chosen printer on Home.** Home shows the chosen printer's number and name; tap it to switch.
-- **One back arrow** next to WarRig Companion on every page, including the printer list; inside a Settings page it goes back to Settings.
-- **Clear print history.** A Clear button on Print history deletes the printer's job history, with the option to reset the totals too.
-- **Shorter Settings.** Three groups: Printer, Alerts and App. Photos in alerts moved into Notifications and the connection check into Connection. Removed: WarRig screen, System status, Printer logs, Language (the app follows the phone's language) and Exit app. Upkeep and Statistics are on Home.
-- **WarRig options locked when WarRig isn't running.** If the printer has WarRig but its screen isn't running (for example the stock screen), WarRig options are locked and nothing is changed.
-- **External spool Retract.** Pulls the filament back out of the extruder gears without cutting it, for TPU or a cold pull (WarRig print macros revision 60).
-- **Motor tuning (TMC) removed**, matching WarRig.
+- **Time left matches WarRig V1.3.13.** The measured rate now counts from the end of the print start (heating, Z tilt, bed mesh, heat soak), the same as the printer screen, so a long print start no longer gives far too much time left. Also on the Print farm.
+- **Nozzle in printer info.** The printer info tab on Home shows the nozzle set on the printer screen, for example 0.4 mm hardened steel.
 
 ---
 
