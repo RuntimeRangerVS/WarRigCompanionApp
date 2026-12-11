@@ -48,6 +48,7 @@ Works with 3D printers running open source klipper, and with WarRig firmware onc
 - **Camera resolution only offers sizes your camera supports.** The list comes from the camera itself, so you can't pick one it can't do.
 - **Camera put back by itself.** After a change, the app checks the camera gives a picture. If it doesn't, the old setting goes back on.
 - **Put back previous camera settings.** A new button restores the camera settings from before the last change, for a camera that stays blank.
+- **Clearer help when the printer stops.** Says whether the filament box, the toolhead board or a missing board stopped it, and what to check, like WarRig V1.3.26.
 
 ## Supported printers
 
